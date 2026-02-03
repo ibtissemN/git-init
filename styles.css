@@ -1,0 +1,22 @@
+/* Basic styles for the project */
+:root{
+  --bg: #f8fafc;
+  --text: #111827;
+  --accent: #0366d6;
+  --max-width: 900px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 2rem;
+  background: var(--bg);
+  color: var(--text);
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+}
+main{max-width:var(--max-width)}
+h1 { color: var(--accent); margin-bottom: 0.5rem; }
+p { line-height: 1.5; }
